@@ -107,7 +107,7 @@ A modular, leakage-free quantitative finance and deep learning pipeline that dyn
 ## Project Structure
 
 ```text
-IS_Refactor/
+SP500-Hybrid-GARCH-LSTM-DCA/
 ├── .gitignore                                # Standard Python/Jupyter ignore rules
 ├── SPEC.md                                   # Approved technical & statistical specification
 ├── PLAN.md                                   # Implementation & unit test plan
@@ -130,7 +130,6 @@ IS_Refactor/
 ├── outputs/
 │   ├── figures/                              # Exported .svg and .png visualizations (20 files)
 │   └── models/                               # Exported model_lstm_hybrid.keras, model_garch_latest.pkl, scalers
-└── IS_Step_1to7 clear output.ipynb           # Original capstone notebook (preserved as reference)
 ```
 
 ---
